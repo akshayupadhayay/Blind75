@@ -24,3 +24,4 @@ def compressChars(s1 : str) -> str:
     return final_str + s1[-1] + str(count)
 
 print(compressChars("aa"))
+print(compressChars("aaabccc"))
