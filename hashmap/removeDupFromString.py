@@ -12,4 +12,4 @@ def dupChars(s1: str) -> str:
     return dup
 
 
-print(dupChars("abcdefbcaffg"))
+print(dupChars("Banana"))

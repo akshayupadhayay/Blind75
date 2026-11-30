@@ -1,4 +1,4 @@
-def firstRepChar(s1: str) -> str:
+def firstNonRepChar(s1: str) -> str:
     d1 = {}
 
     for ch in s1:
@@ -11,4 +11,4 @@ def firstRepChar(s1: str) -> str:
     return ""
 
 
-print(firstRepChar("abcdefbac"))
+print(firstNonRepChar("abcdefbac"))

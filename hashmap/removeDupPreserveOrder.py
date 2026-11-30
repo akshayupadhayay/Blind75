@@ -1,14 +1,14 @@
-def remDupPresOrder(s1: str) -> str:
+def removeDuplicate(s):
+    #Banana -> Ban
 
+    l1 = []
     seen = set()
-    final_str = []
 
-    for ch in s1:
+    for ch in s:
         if ch not in seen:
+            l1.append(ch)
             seen.add(ch)
-            final_str += ch
+    
+    return "".join(l1)
 
-    return "".join(final_str)
-
-
-print(remDupPresOrder("programming"))
+print(removeDuplicate("Banana"))
