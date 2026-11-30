@@ -1,15 +1,15 @@
-s1 = "abbccddddeffaa"  # {a:3, b:2, c:2, d:4, e:1, f:2}
+def maxMin(l1):
+    # [2,1,3,6,2,7,8]
 
-d1 = {}
-max_val = float("-inf")
-second_max = float("-inf")
+    max = float("-inf")
+    min = float("inf")
 
-for ch in s1:
-    d1[ch] = d1.get(ch, 0) + 1
+    for num in range(len(l1)):
+        if l1[num] > max:
+            max = l1[num]
+        elif l1[num] < min:
+            min = l1[num]
+    
+    return max, min
 
-for v in d1.values():
-    if v > max_val:
-        second_max = max_val
-        max_val = v
-    elif v > second_max and v <= max_val:
-        second_max = v
+print(maxMin([2,1,3,6,2,7,8]))
